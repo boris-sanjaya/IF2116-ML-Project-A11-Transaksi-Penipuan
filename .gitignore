@@ -1,0 +1,17 @@
+# data mentah dan hasil turunan berukuran besar
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/external/*
+!data/external/.gitkeep
+models/final_model/*
+!models/final_model/.gitkeep
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+*.zip
