@@ -1,0 +1,10 @@
+{
+  "status": "belum_ditetapkan",
+  "final_model": null,
+  "best_params": null,
+  "engineer": null,
+  "k": null,
+  "threshold": null,
+  "random_state": 42,
+  "catatan": "Diisi otomatis oleh notebooks/08_model_comparison.ipynb setelah tuning (notebook 07)."
+}
