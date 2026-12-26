@@ -1,0 +1,9 @@
+# Lingkungan eksekusi eksperimen Milestone 2 (Google Colab), dicatat oleh notebook
+python==3.13.18
+scikit-learn==1.6.1
+pandas==2.2.3
+numpy==2.4.6
+
+# Rentang versi minimum yang dipakai kode (lihat ../requirements.txt)
+# scikit-learn>=1.4 (Pipeline.set_output pada pandas dibutuhkan sejak Milestone 3)
+# Versi lingkungan untuk setiap eksekusi akhir ditulis notebook 09 ke environment_final_run.json

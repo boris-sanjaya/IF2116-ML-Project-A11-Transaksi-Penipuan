@@ -1,0 +1,51 @@
+{
+  "project_id": "A11",
+  "dataset": "mlg-ulb/creditcardfraud",
+  "target": "Class",
+  "random_state": 42,
+  "split": {
+    "test_size": 0.2,
+    "stratify": true,
+    "train_rows": 227845,
+    "train_fraud": 394,
+    "test_rows": 56962,
+    "test_fraud": 98
+  },
+  "cv": {
+    "type": "StratifiedKFold",
+    "n_splits": 5,
+    "shuffle": true
+  },
+  "primary_metric": "average_precision (PR-AUC)",
+  "other_metrics": [
+    "recall",
+    "precision",
+    "f1",
+    "roc_auc",
+    "mcc"
+  ],
+  "default_threshold": 0.5,
+  "scaling": "RobustScaler pada Time, Amount (dan Amount_log bila FE aktif) di dalam Pipeline",
+  "feature_engineering": [
+    "Amount_log",
+    "Hour_sin",
+    "Hour_cos",
+    "Amount_small",
+    "Amount_round",
+    "V_norm",
+    "V_core_mean"
+  ],
+  "feature_selection": {
+    "method": "SelectKBest(f_classif)",
+    "k_rule": "one-standard-error pada 5-fold CV data latih",
+    "correlation_filter": "|r| > 0.95 (hanya dilaporkan)"
+  },
+  "milestones_done": [
+    "M1",
+    "M2"
+  ],
+  "milestones_pending_results": [
+    "M3"
+  ],
+  "final_model": null
+}
