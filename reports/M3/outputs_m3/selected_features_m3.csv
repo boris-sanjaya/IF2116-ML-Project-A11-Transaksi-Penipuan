@@ -1,0 +1,269 @@
+Model,Config,fitur,dipertahankan,frekuensi_fold
+Logistic Regression,A: Original,Time,1,5
+Logistic Regression,A: Original,Amount,1,5
+Logistic Regression,A: Original,V1,1,5
+Logistic Regression,A: Original,V2,1,5
+Logistic Regression,A: Original,V3,1,5
+Logistic Regression,A: Original,V4,1,5
+Logistic Regression,A: Original,V5,1,5
+Logistic Regression,A: Original,V6,1,5
+Logistic Regression,A: Original,V7,1,5
+Logistic Regression,A: Original,V8,1,5
+Logistic Regression,A: Original,V9,1,5
+Logistic Regression,A: Original,V10,1,5
+Logistic Regression,A: Original,V11,1,5
+Logistic Regression,A: Original,V12,1,5
+Logistic Regression,A: Original,V13,1,5
+Logistic Regression,A: Original,V14,1,5
+Logistic Regression,A: Original,V15,1,5
+Logistic Regression,A: Original,V16,1,5
+Logistic Regression,A: Original,V17,1,5
+Logistic Regression,A: Original,V18,1,5
+Logistic Regression,A: Original,V19,1,5
+Logistic Regression,A: Original,V20,1,5
+Logistic Regression,A: Original,V21,1,5
+Logistic Regression,A: Original,V22,1,5
+Logistic Regression,A: Original,V23,1,5
+Logistic Regression,A: Original,V24,1,5
+Logistic Regression,A: Original,V25,1,5
+Logistic Regression,A: Original,V26,1,5
+Logistic Regression,A: Original,V27,1,5
+Logistic Regression,A: Original,V28,1,5
+Logistic Regression,B: Engineered,Time,1,5
+Logistic Regression,B: Engineered,Amount,1,5
+Logistic Regression,B: Engineered,Amount_log,1,5
+Logistic Regression,B: Engineered,V1,1,5
+Logistic Regression,B: Engineered,V2,1,5
+Logistic Regression,B: Engineered,V3,1,5
+Logistic Regression,B: Engineered,V4,1,5
+Logistic Regression,B: Engineered,V5,1,5
+Logistic Regression,B: Engineered,V6,1,5
+Logistic Regression,B: Engineered,V7,1,5
+Logistic Regression,B: Engineered,V8,1,5
+Logistic Regression,B: Engineered,V9,1,5
+Logistic Regression,B: Engineered,V10,1,5
+Logistic Regression,B: Engineered,V11,1,5
+Logistic Regression,B: Engineered,V12,1,5
+Logistic Regression,B: Engineered,V13,1,5
+Logistic Regression,B: Engineered,V14,1,5
+Logistic Regression,B: Engineered,V15,1,5
+Logistic Regression,B: Engineered,V16,1,5
+Logistic Regression,B: Engineered,V17,1,5
+Logistic Regression,B: Engineered,V18,1,5
+Logistic Regression,B: Engineered,V19,1,5
+Logistic Regression,B: Engineered,V20,1,5
+Logistic Regression,B: Engineered,V21,1,5
+Logistic Regression,B: Engineered,V22,1,5
+Logistic Regression,B: Engineered,V23,1,5
+Logistic Regression,B: Engineered,V24,1,5
+Logistic Regression,B: Engineered,V25,1,5
+Logistic Regression,B: Engineered,V26,1,5
+Logistic Regression,B: Engineered,V27,1,5
+Logistic Regression,B: Engineered,V28,1,5
+Logistic Regression,B: Engineered,Hour_sin,1,5
+Logistic Regression,B: Engineered,Hour_cos,1,5
+Logistic Regression,B: Engineered,Amount_small,1,5
+Logistic Regression,B: Engineered,Amount_round,1,5
+Logistic Regression,B: Engineered,V_norm,1,5
+Logistic Regression,B: Engineered,V_core_mean,1,5
+Logistic Regression,C: Selected,Time,0,0
+Logistic Regression,C: Selected,Amount,0,0
+Logistic Regression,C: Selected,V1,0,0
+Logistic Regression,C: Selected,V2,0,0
+Logistic Regression,C: Selected,V3,1,3
+Logistic Regression,C: Selected,V4,0,0
+Logistic Regression,C: Selected,V5,0,0
+Logistic Regression,C: Selected,V6,0,0
+Logistic Regression,C: Selected,V7,0,0
+Logistic Regression,C: Selected,V8,0,0
+Logistic Regression,C: Selected,V9,0,0
+Logistic Regression,C: Selected,V10,1,5
+Logistic Regression,C: Selected,V11,0,0
+Logistic Regression,C: Selected,V12,1,5
+Logistic Regression,C: Selected,V13,0,0
+Logistic Regression,C: Selected,V14,1,5
+Logistic Regression,C: Selected,V15,0,0
+Logistic Regression,C: Selected,V16,0,2
+Logistic Regression,C: Selected,V17,1,5
+Logistic Regression,C: Selected,V18,0,0
+Logistic Regression,C: Selected,V19,0,0
+Logistic Regression,C: Selected,V20,0,0
+Logistic Regression,C: Selected,V21,0,0
+Logistic Regression,C: Selected,V22,0,0
+Logistic Regression,C: Selected,V23,0,0
+Logistic Regression,C: Selected,V24,0,0
+Logistic Regression,C: Selected,V25,0,0
+Logistic Regression,C: Selected,V26,0,0
+Logistic Regression,C: Selected,V27,0,0
+Logistic Regression,C: Selected,V28,0,0
+Logistic Regression,D: Engineered + Selected,Time,0,0
+Logistic Regression,D: Engineered + Selected,Amount,0,0
+Logistic Regression,D: Engineered + Selected,Amount_log,0,0
+Logistic Regression,D: Engineered + Selected,V1,0,0
+Logistic Regression,D: Engineered + Selected,V2,0,0
+Logistic Regression,D: Engineered + Selected,V3,0,0
+Logistic Regression,D: Engineered + Selected,V4,0,0
+Logistic Regression,D: Engineered + Selected,V5,0,0
+Logistic Regression,D: Engineered + Selected,V6,0,0
+Logistic Regression,D: Engineered + Selected,V7,0,0
+Logistic Regression,D: Engineered + Selected,V8,0,0
+Logistic Regression,D: Engineered + Selected,V9,0,0
+Logistic Regression,D: Engineered + Selected,V10,0,0
+Logistic Regression,D: Engineered + Selected,V11,0,0
+Logistic Regression,D: Engineered + Selected,V12,0,0
+Logistic Regression,D: Engineered + Selected,V13,0,0
+Logistic Regression,D: Engineered + Selected,V14,1,5
+Logistic Regression,D: Engineered + Selected,V15,0,0
+Logistic Regression,D: Engineered + Selected,V16,0,0
+Logistic Regression,D: Engineered + Selected,V17,1,5
+Logistic Regression,D: Engineered + Selected,V18,0,0
+Logistic Regression,D: Engineered + Selected,V19,0,0
+Logistic Regression,D: Engineered + Selected,V20,0,0
+Logistic Regression,D: Engineered + Selected,V21,0,0
+Logistic Regression,D: Engineered + Selected,V22,0,0
+Logistic Regression,D: Engineered + Selected,V23,0,0
+Logistic Regression,D: Engineered + Selected,V24,0,0
+Logistic Regression,D: Engineered + Selected,V25,0,0
+Logistic Regression,D: Engineered + Selected,V26,0,0
+Logistic Regression,D: Engineered + Selected,V27,0,0
+Logistic Regression,D: Engineered + Selected,V28,0,0
+Logistic Regression,D: Engineered + Selected,Hour_sin,0,0
+Logistic Regression,D: Engineered + Selected,Hour_cos,0,0
+Logistic Regression,D: Engineered + Selected,Amount_small,0,0
+Logistic Regression,D: Engineered + Selected,Amount_round,0,0
+Logistic Regression,D: Engineered + Selected,V_norm,0,0
+Logistic Regression,D: Engineered + Selected,V_core_mean,1,5
+HistGradientBoosting,A: Original,Time,1,5
+HistGradientBoosting,A: Original,Amount,1,5
+HistGradientBoosting,A: Original,V1,1,5
+HistGradientBoosting,A: Original,V2,1,5
+HistGradientBoosting,A: Original,V3,1,5
+HistGradientBoosting,A: Original,V4,1,5
+HistGradientBoosting,A: Original,V5,1,5
+HistGradientBoosting,A: Original,V6,1,5
+HistGradientBoosting,A: Original,V7,1,5
+HistGradientBoosting,A: Original,V8,1,5
+HistGradientBoosting,A: Original,V9,1,5
+HistGradientBoosting,A: Original,V10,1,5
+HistGradientBoosting,A: Original,V11,1,5
+HistGradientBoosting,A: Original,V12,1,5
+HistGradientBoosting,A: Original,V13,1,5
+HistGradientBoosting,A: Original,V14,1,5
+HistGradientBoosting,A: Original,V15,1,5
+HistGradientBoosting,A: Original,V16,1,5
+HistGradientBoosting,A: Original,V17,1,5
+HistGradientBoosting,A: Original,V18,1,5
+HistGradientBoosting,A: Original,V19,1,5
+HistGradientBoosting,A: Original,V20,1,5
+HistGradientBoosting,A: Original,V21,1,5
+HistGradientBoosting,A: Original,V22,1,5
+HistGradientBoosting,A: Original,V23,1,5
+HistGradientBoosting,A: Original,V24,1,5
+HistGradientBoosting,A: Original,V25,1,5
+HistGradientBoosting,A: Original,V26,1,5
+HistGradientBoosting,A: Original,V27,1,5
+HistGradientBoosting,A: Original,V28,1,5
+HistGradientBoosting,B: Engineered,Time,1,5
+HistGradientBoosting,B: Engineered,Amount,1,5
+HistGradientBoosting,B: Engineered,Amount_log,1,5
+HistGradientBoosting,B: Engineered,V1,1,5
+HistGradientBoosting,B: Engineered,V2,1,5
+HistGradientBoosting,B: Engineered,V3,1,5
+HistGradientBoosting,B: Engineered,V4,1,5
+HistGradientBoosting,B: Engineered,V5,1,5
+HistGradientBoosting,B: Engineered,V6,1,5
+HistGradientBoosting,B: Engineered,V7,1,5
+HistGradientBoosting,B: Engineered,V8,1,5
+HistGradientBoosting,B: Engineered,V9,1,5
+HistGradientBoosting,B: Engineered,V10,1,5
+HistGradientBoosting,B: Engineered,V11,1,5
+HistGradientBoosting,B: Engineered,V12,1,5
+HistGradientBoosting,B: Engineered,V13,1,5
+HistGradientBoosting,B: Engineered,V14,1,5
+HistGradientBoosting,B: Engineered,V15,1,5
+HistGradientBoosting,B: Engineered,V16,1,5
+HistGradientBoosting,B: Engineered,V17,1,5
+HistGradientBoosting,B: Engineered,V18,1,5
+HistGradientBoosting,B: Engineered,V19,1,5
+HistGradientBoosting,B: Engineered,V20,1,5
+HistGradientBoosting,B: Engineered,V21,1,5
+HistGradientBoosting,B: Engineered,V22,1,5
+HistGradientBoosting,B: Engineered,V23,1,5
+HistGradientBoosting,B: Engineered,V24,1,5
+HistGradientBoosting,B: Engineered,V25,1,5
+HistGradientBoosting,B: Engineered,V26,1,5
+HistGradientBoosting,B: Engineered,V27,1,5
+HistGradientBoosting,B: Engineered,V28,1,5
+HistGradientBoosting,B: Engineered,Hour_sin,1,5
+HistGradientBoosting,B: Engineered,Hour_cos,1,5
+HistGradientBoosting,B: Engineered,Amount_small,1,5
+HistGradientBoosting,B: Engineered,Amount_round,1,5
+HistGradientBoosting,B: Engineered,V_norm,1,5
+HistGradientBoosting,B: Engineered,V_core_mean,1,5
+HistGradientBoosting,C: Selected,Time,0,0
+HistGradientBoosting,C: Selected,Amount,0,0
+HistGradientBoosting,C: Selected,V1,0,0
+HistGradientBoosting,C: Selected,V2,0,0
+HistGradientBoosting,C: Selected,V3,1,3
+HistGradientBoosting,C: Selected,V4,0,0
+HistGradientBoosting,C: Selected,V5,0,0
+HistGradientBoosting,C: Selected,V6,0,0
+HistGradientBoosting,C: Selected,V7,0,0
+HistGradientBoosting,C: Selected,V8,0,0
+HistGradientBoosting,C: Selected,V9,0,0
+HistGradientBoosting,C: Selected,V10,1,5
+HistGradientBoosting,C: Selected,V11,0,0
+HistGradientBoosting,C: Selected,V12,1,5
+HistGradientBoosting,C: Selected,V13,0,0
+HistGradientBoosting,C: Selected,V14,1,5
+HistGradientBoosting,C: Selected,V15,0,0
+HistGradientBoosting,C: Selected,V16,0,2
+HistGradientBoosting,C: Selected,V17,1,5
+HistGradientBoosting,C: Selected,V18,0,0
+HistGradientBoosting,C: Selected,V19,0,0
+HistGradientBoosting,C: Selected,V20,0,0
+HistGradientBoosting,C: Selected,V21,0,0
+HistGradientBoosting,C: Selected,V22,0,0
+HistGradientBoosting,C: Selected,V23,0,0
+HistGradientBoosting,C: Selected,V24,0,0
+HistGradientBoosting,C: Selected,V25,0,0
+HistGradientBoosting,C: Selected,V26,0,0
+HistGradientBoosting,C: Selected,V27,0,0
+HistGradientBoosting,C: Selected,V28,0,0
+HistGradientBoosting,D: Engineered + Selected,Time,0,0
+HistGradientBoosting,D: Engineered + Selected,Amount,0,0
+HistGradientBoosting,D: Engineered + Selected,Amount_log,0,0
+HistGradientBoosting,D: Engineered + Selected,V1,0,0
+HistGradientBoosting,D: Engineered + Selected,V2,0,0
+HistGradientBoosting,D: Engineered + Selected,V3,0,0
+HistGradientBoosting,D: Engineered + Selected,V4,0,0
+HistGradientBoosting,D: Engineered + Selected,V5,0,0
+HistGradientBoosting,D: Engineered + Selected,V6,0,0
+HistGradientBoosting,D: Engineered + Selected,V7,0,0
+HistGradientBoosting,D: Engineered + Selected,V8,0,0
+HistGradientBoosting,D: Engineered + Selected,V9,0,0
+HistGradientBoosting,D: Engineered + Selected,V10,0,0
+HistGradientBoosting,D: Engineered + Selected,V11,0,0
+HistGradientBoosting,D: Engineered + Selected,V12,0,0
+HistGradientBoosting,D: Engineered + Selected,V13,0,0
+HistGradientBoosting,D: Engineered + Selected,V14,1,5
+HistGradientBoosting,D: Engineered + Selected,V15,0,0
+HistGradientBoosting,D: Engineered + Selected,V16,0,0
+HistGradientBoosting,D: Engineered + Selected,V17,1,5
+HistGradientBoosting,D: Engineered + Selected,V18,0,0
+HistGradientBoosting,D: Engineered + Selected,V19,0,0
+HistGradientBoosting,D: Engineered + Selected,V20,0,0
+HistGradientBoosting,D: Engineered + Selected,V21,0,0
+HistGradientBoosting,D: Engineered + Selected,V22,0,0
+HistGradientBoosting,D: Engineered + Selected,V23,0,0
+HistGradientBoosting,D: Engineered + Selected,V24,0,0
+HistGradientBoosting,D: Engineered + Selected,V25,0,0
+HistGradientBoosting,D: Engineered + Selected,V26,0,0
+HistGradientBoosting,D: Engineered + Selected,V27,0,0
+HistGradientBoosting,D: Engineered + Selected,V28,0,0
+HistGradientBoosting,D: Engineered + Selected,Hour_sin,0,0
+HistGradientBoosting,D: Engineered + Selected,Hour_cos,0,0
+HistGradientBoosting,D: Engineered + Selected,Amount_small,0,0
+HistGradientBoosting,D: Engineered + Selected,Amount_round,0,0
+HistGradientBoosting,D: Engineered + Selected,V_norm,0,0
+HistGradientBoosting,D: Engineered + Selected,V_core_mean,1,5

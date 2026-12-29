@@ -1,0 +1,38 @@
+fitur,kelompok,deskripsi,skala_RobustScaler,di_A,di_B,di_C_LR,di_D_LR,di_C_HGB,di_D_HGB
+Time,Asli,Detik sejak transaksi pertama,ya,ya,ya,tidak,tidak,tidak,tidak
+V1,Asli,Komponen PCA (anonim),tidak,ya,ya,tidak,tidak,tidak,tidak
+V2,Asli,Komponen PCA (anonim),tidak,ya,ya,tidak,tidak,tidak,tidak
+V3,Asli,Komponen PCA (anonim),tidak,ya,ya,ya,tidak,ya,tidak
+V4,Asli,Komponen PCA (anonim),tidak,ya,ya,tidak,tidak,tidak,tidak
+V5,Asli,Komponen PCA (anonim),tidak,ya,ya,tidak,tidak,tidak,tidak
+V6,Asli,Komponen PCA (anonim),tidak,ya,ya,tidak,tidak,tidak,tidak
+V7,Asli,Komponen PCA (anonim),tidak,ya,ya,tidak,tidak,tidak,tidak
+V8,Asli,Komponen PCA (anonim),tidak,ya,ya,tidak,tidak,tidak,tidak
+V9,Asli,Komponen PCA (anonim),tidak,ya,ya,tidak,tidak,tidak,tidak
+V10,Asli,Komponen PCA (anonim),tidak,ya,ya,ya,tidak,ya,tidak
+V11,Asli,Komponen PCA (anonim),tidak,ya,ya,tidak,tidak,tidak,tidak
+V12,Asli,Komponen PCA (anonim),tidak,ya,ya,ya,tidak,ya,tidak
+V13,Asli,Komponen PCA (anonim),tidak,ya,ya,tidak,tidak,tidak,tidak
+V14,Asli,Komponen PCA (anonim),tidak,ya,ya,ya,ya,ya,ya
+V15,Asli,Komponen PCA (anonim),tidak,ya,ya,tidak,tidak,tidak,tidak
+V16,Asli,Komponen PCA (anonim),tidak,ya,ya,tidak,tidak,tidak,tidak
+V17,Asli,Komponen PCA (anonim),tidak,ya,ya,ya,ya,ya,ya
+V18,Asli,Komponen PCA (anonim),tidak,ya,ya,tidak,tidak,tidak,tidak
+V19,Asli,Komponen PCA (anonim),tidak,ya,ya,tidak,tidak,tidak,tidak
+V20,Asli,Komponen PCA (anonim),tidak,ya,ya,tidak,tidak,tidak,tidak
+V21,Asli,Komponen PCA (anonim),tidak,ya,ya,tidak,tidak,tidak,tidak
+V22,Asli,Komponen PCA (anonim),tidak,ya,ya,tidak,tidak,tidak,tidak
+V23,Asli,Komponen PCA (anonim),tidak,ya,ya,tidak,tidak,tidak,tidak
+V24,Asli,Komponen PCA (anonim),tidak,ya,ya,tidak,tidak,tidak,tidak
+V25,Asli,Komponen PCA (anonim),tidak,ya,ya,tidak,tidak,tidak,tidak
+V26,Asli,Komponen PCA (anonim),tidak,ya,ya,tidak,tidak,tidak,tidak
+V27,Asli,Komponen PCA (anonim),tidak,ya,ya,tidak,tidak,tidak,tidak
+V28,Asli,Komponen PCA (anonim),tidak,ya,ya,tidak,tidak,tidak,tidak
+Amount,Asli,Nominal transaksi,ya,ya,ya,tidak,tidak,tidak,tidak
+Amount_log,Rekayasa,ln(1 + Amount),ya,tidak,ya,tidak,tidak,tidak,tidak
+Hour_sin,Rekayasa,sin posisi dalam siklus 24 jam,tidak,tidak,ya,tidak,tidak,tidak,tidak
+Hour_cos,Rekayasa,cos posisi dalam siklus 24 jam,tidak,tidak,ya,tidak,tidak,tidak,tidak
+Amount_small,Rekayasa,1 bila Amount <= 2,tidak,tidak,ya,tidak,tidak,tidak,tidak
+Amount_round,Rekayasa,1 bila Amount > 0 dan kelipatan 10,tidak,tidak,ya,tidak,tidak,tidak,tidak
+V_norm,Rekayasa,Norma L2 dari V1-V28,tidak,tidak,ya,tidak,tidak,tidak,tidak
+V_core_mean,Rekayasa,"Rata-rata V14, V10, V12",tidak,tidak,ya,tidak,ya,tidak,ya
