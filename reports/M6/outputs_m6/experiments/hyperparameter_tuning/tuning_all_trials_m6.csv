@@ -1,0 +1,25 @@
+Model,params,mean_test_score,std_test_score,rank_test_score,mean_fit_time
+Logistic Regression,{'clf__C': 0.001},0.7263527891295725,0.05887990396969315,6,3.357960891723633
+Logistic Regression,{'clf__C': 0.01},0.7547834404917918,0.051563922414105415,5,2.9132615089416505
+Logistic Regression,{'clf__C': 0.1},0.7567943187605114,0.05166283009593374,3,3.6554685115814207
+Logistic Regression,{'clf__C': 1},0.7566517653537341,0.051376822815723575,4,3.5999151706695556
+Logistic Regression,{'clf__C': 10},0.756814886202143,0.051482444539902965,2,3.9191015720367433
+Logistic Regression,{'clf__C': 100},0.7569076089315673,0.05161470567165056,1,3.513159656524658
+HistGradientBoosting,"{'clf__min_samples_leaf': 50, 'clf__max_leaf_nodes': 15, 'clf__max_iter': 300, 'clf__learning_rate': 0.2, 'clf__l2_regularization': 10.0}",0.7547121582289533,0.03546245566985053,1,2.3760581970214845
+HistGradientBoosting,"{'clf__min_samples_leaf': 20, 'clf__max_leaf_nodes': 31, 'clf__max_iter': 300, 'clf__learning_rate': 0.1, 'clf__l2_regularization': 0.0}",0.7460376816504837,0.029455783211216918,6,2.783576011657715
+HistGradientBoosting,"{'clf__min_samples_leaf': 20, 'clf__max_leaf_nodes': 15, 'clf__max_iter': 300, 'clf__learning_rate': 0.1, 'clf__l2_regularization': 0.1}",0.7478057793698769,0.034530780625366374,5,2.8122721672058106
+HistGradientBoosting,"{'clf__min_samples_leaf': 20, 'clf__max_leaf_nodes': 31, 'clf__max_iter': 100, 'clf__learning_rate': 0.05, 'clf__l2_regularization': 0.0}",0.7375886910752534,0.035422912373357054,9,3.990955877304077
+HistGradientBoosting,"{'clf__min_samples_leaf': 100, 'clf__max_leaf_nodes': 31, 'clf__max_iter': 200, 'clf__learning_rate': 0.1, 'clf__l2_regularization': 10.0}",0.751485852450886,0.03168398832199684,2,2.907920265197754
+HistGradientBoosting,"{'clf__min_samples_leaf': 100, 'clf__max_leaf_nodes': 31, 'clf__max_iter': 100, 'clf__learning_rate': 0.1, 'clf__l2_regularization': 1.0}",0.7512365143475421,0.033825380774612564,3,2.868847131729126
+HistGradientBoosting,"{'clf__min_samples_leaf': 20, 'clf__max_leaf_nodes': 15, 'clf__max_iter': 200, 'clf__learning_rate': 0.2, 'clf__l2_regularization': 10.0}",0.7508012998852598,0.03661139531508756,4,2.3649887561798097
+HistGradientBoosting,"{'clf__min_samples_leaf': 50, 'clf__max_leaf_nodes': 15, 'clf__max_iter': 300, 'clf__learning_rate': 0.05, 'clf__l2_regularization': 0.1}",0.7425882601078326,0.03447769963204695,7,4.0775655746459964
+HistGradientBoosting,"{'clf__min_samples_leaf': 20, 'clf__max_leaf_nodes': 63, 'clf__max_iter': 100, 'clf__learning_rate': 0.2, 'clf__l2_regularization': 0.1}",0.7289929000509875,0.0344631475370845,10,2.2826988220214846
+HistGradientBoosting,"{'clf__min_samples_leaf': 50, 'clf__max_leaf_nodes': 31, 'clf__max_iter': 200, 'clf__learning_rate': 0.05, 'clf__l2_regularization': 0.1}",0.7401080545695274,0.03464534065350715,8,3.68638162612915
+Extra Trees,"{'clf__n_estimators': 200, 'clf__min_samples_leaf': 1, 'clf__max_features': 'sqrt', 'clf__max_depth': 10}",0.8360632048746913,0.02587251332728524,5,19.80197367668152
+Extra Trees,"{'clf__n_estimators': 200, 'clf__min_samples_leaf': 2, 'clf__max_features': 0.3, 'clf__max_depth': 20}",0.8420157029386945,0.021342743838241283,3,46.54460339546203
+Extra Trees,"{'clf__n_estimators': 100, 'clf__min_samples_leaf': 2, 'clf__max_features': 0.3, 'clf__max_depth': 20}",0.8414934362900818,0.021597244444461042,4,23.15727491378784
+Extra Trees,"{'clf__n_estimators': 100, 'clf__min_samples_leaf': 2, 'clf__max_features': 0.3, 'clf__max_depth': None}",0.8466986021384135,0.024993791464277763,1,22.978698778152467
+Extra Trees,"{'clf__n_estimators': 300, 'clf__min_samples_leaf': 5, 'clf__max_features': 'sqrt', 'clf__max_depth': 20}",0.8234629070123407,0.026314708922171758,8,47.573138904571536
+Extra Trees,"{'clf__n_estimators': 300, 'clf__min_samples_leaf': 2, 'clf__max_features': 'sqrt', 'clf__max_depth': None}",0.8446002983393639,0.02388949306139102,2,51.42149386405945
+Extra Trees,"{'clf__n_estimators': 300, 'clf__min_samples_leaf': 5, 'clf__max_features': 0.3, 'clf__max_depth': None}",0.8359217399531745,0.026014088385533776,6,69.35706295967103
+Extra Trees,"{'clf__n_estimators': 200, 'clf__min_samples_leaf': 5, 'clf__max_features': 0.3, 'clf__max_depth': 20}",0.8321007916209174,0.022705362163321276,7,45.13022346496582

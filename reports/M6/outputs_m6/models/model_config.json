@@ -1,0 +1,18 @@
+{
+  "status": "dipilih_otomatis_dari_hasil_M6",
+  "final_model": "Extra Trees",
+  "best_params": {
+    "n_estimators": 100,
+    "min_samples_leaf": 2,
+    "max_features": 0.3,
+    "max_depth": null
+  },
+  "engineer": false,
+  "k": null,
+  "threshold": 0.45,
+  "threshold_basis": "maks. F1 pada prediksi out-of-fold data latih",
+  "justifikasi": "Extra Trees (tuned): PR-AUC CV 0.8467 ± 0.0250, waktu CV 123 dtk. Dipilih sebagai yang tercepat di antara 1 kandidat dengan PR-AUC CV >= 0.8217 (terbaik dikurangi 1 std).",
+  "random_state": 42,
+  "cv": "5-fold stratified",
+  "catatan": "Data uji belum dipakai untuk keputusan apa pun sampai notebook 09."
+}

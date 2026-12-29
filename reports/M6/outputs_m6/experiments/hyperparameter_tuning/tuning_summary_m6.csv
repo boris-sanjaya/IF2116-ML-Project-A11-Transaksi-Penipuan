@@ -1,0 +1,4 @@
+Model,Metode,Kombinasi_dicoba,Best_CV_PR_AUC,Std_CV,Waktu_dtk,Best_params
+Logistic Regression,GridSearchCV,6,0.7569076089315673,0.05161470567165056,111.48804426193237,"{""C"": 100}"
+HistGradientBoosting,RandomizedSearchCV (n_iter=10),10,0.7547121582289533,0.03546245566985053,165.76445817947388,"{""min_samples_leaf"": 50, ""max_leaf_nodes"": 15, ""max_iter"": 300, ""learning_rate"": 0.2, ""l2_regularization"": 10.0}"
+Extra Trees,RandomizedSearchCV (n_iter=8),8,0.8466986021384135,0.024993791464277763,1695.6769897937775,"{""n_estimators"": 100, ""min_samples_leaf"": 2, ""max_features"": 0.3, ""max_depth"": null}"

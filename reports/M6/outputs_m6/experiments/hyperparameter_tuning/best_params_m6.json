@@ -1,0 +1,24 @@
+{
+  "engineer": false,
+  "k": null,
+  "best_params": {
+    "Logistic Regression": {
+      "C": 100
+    },
+    "HistGradientBoosting": {
+      "min_samples_leaf": 50,
+      "max_leaf_nodes": 15,
+      "max_iter": 300,
+      "learning_rate": 0.2,
+      "l2_regularization": 10.0
+    },
+    "Extra Trees": {
+      "n_estimators": 100,
+      "min_samples_leaf": 2,
+      "max_features": 0.3,
+      "max_depth": null
+    }
+  },
+  "cv": "5-fold stratified, seed 42",
+  "scoring": "average_precision"
+}
